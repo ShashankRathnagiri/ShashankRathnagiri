@@ -8,117 +8,95 @@
 <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-0072FF?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
 </a></div>---
 
-<div align="center">👋 Hello, I'm Shashank!
+👋 Hello, I'm Shashank!
 
-💻 A passionate Frontend Developer from India
+<div align="center">💻 Frontend Developer | Python Enthusiast | AI & ML Explorer
 
-</div>I enjoy exploring technology, building projects, learning new concepts, and continuously improving my development skills.
+</div>I enjoy exploring technology, building practical projects, learning new concepts, and continuously improving my development skills.
 
-My interests include:
+🚀 What I'm Interested In
 
-* 💻 Frontend & Web Development
-* 🐍 Python
-* ☕ Java
-* 🗄️ SQL & Databases
-* 🤖 Artificial Intelligence & Machine Learning
-* 📊 Data & Analytics
-* 🚀 Building practical projects
-* 🧠 Exploring new technologies
+- 💻 Frontend & Web Development
+- 🐍 Python
+- ☕ Java
+- 🗄️ SQL & Databases
+- 🤖 Artificial Intelligence & Machine Learning
+- 📊 Data & Analytics
+- 🌱 Machine Learning Projects
+- 🚀 Building Practical Applications
+- 🧠 Exploring New Technologies
 
 ---
 
-<div align="center">⚡ My Development Philosophy
+⚡ My Development Philosophy
 
-Learn → Build → Improve → Repeat
+<div align="center">Learn → Build → Improve → Repeat 🚀
 
 </div>---
 
-🛠️ Languages & Tools
+🛠️ Languages & Technologies
 
-<div align="center">☁️ Cloud & Platforms
+☁️ Cloud & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp" alt="Cloud Technologies"/>
-</p>💻 Programming Languages
+<div align="center"><img src="https://skillicons.dev/icons?i=aws,azure,gcp" alt="Cloud Technologies"/></div>💻 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,php" alt="Programming Languages"/>
-</p>🌐 Web Development
+<div align="center"><img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,php" alt="Programming Languages"/></div>🌐 Web Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,angular,django,dotnet,flask,gatsby,nodejs" alt="Web Technologies"/>
-</p>🗄️ Databases
+<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,angular,django,dotnet,flask,gatsby,nodejs" alt="Web Technologies"/></div>🗄️ Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,oracle" alt="Databases"/>
-</p>🤖 AI • Data • Machine Learning
+<div align="center"><img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,oracle" alt="Databases"/></div>🤖 AI • Data • Machine Learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI Technologies"/>
-</p>🔧 Development Tools
+<div align="center"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI Technologies"/></div>🔧 Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,bash" alt="Development Tools"/>
-</p>🎨 Other Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=arduino,unity" alt="Other Technologies"/>
-</p></div>---
+<div align="center"><img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,bash,vscode" alt="Development Tools"/></div>---
 
 📊 GitHub Analytics
 
-<div align="center"><a href="https://github.com/shashankrathnagiri">
-<img src="https://github-readme-stats.vercel.app/api?username=shashankrathnagiri&show_icons=true&theme=tokyonight&hide_border=true" height="185" alt="GitHub Statistics"/>
-</a><a href="https://github.com/shashankrathnagiri">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=shashankrathnagiri&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="185" alt="Top Languages"/>
-</a></div>---
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=shashankrathnagiri&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180" alt="GitHub Statistics"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashankrathnagiri&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Top Languages"/></div>---
 
 🔥 Contribution Streak
 
-<div align="center"><img src="https://streak-stats.demolab.com?user=shashankrathnagiri&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/></div>---
+<div align="center"><img src="https://streak-stats.demolab.com?user=shashankrathnagiri&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/></div>---
 
 📈 Contribution Activity
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shashankrathnagiri&bg_color=0D1117&color=00C6FF&line=0072FF&point=FFFFFF&area=true&hide_border=true&custom_title=Shashank%20Rathnagiri%20-%20Contribution%20Activity" width="100%" alt="Contribution Activity Graph"/></div>---
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shashankrathnagiri&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity"/></div>---
 
 🏆 GitHub Achievements
 
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=shashankrathnagiri&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="90%" alt="GitHub Achievements"/></div>---
+<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=shashankrathnagiri&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="100%" alt="GitHub Achievements"/></div>---
 
 🚀 Featured Projects
 
-<div align="center"><a href="https://github.com/shashankrathnagiri">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shashankrathnagiri&repo=college-enquiry-chatbot&theme=tokyonight&hide_border=true" width="47%" alt="College Enquiry Chatbot"/>
-</a><a href="https://github.com/shashankrathnagiri">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shashankrathnagiri&repo=intelligent-medicine-reminder-system&theme=tokyonight&hide_border=true" width="47%" alt="Intelligent Medicine Reminder System"/>
-</a></div>---
+<div align="center"><a href="https://github.com/shashankrathnagiri"><img src="https://img.shields.io/badge/💬%20COLLEGE%20ENQUIRY%20CHATBOT-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="College Enquiry Chatbot"/></a><br><br>
+
+<a href="https://github.com/shashankrathnagiri"><img src="https://img.shields.io/badge/💊%20INTELLIGENT%20MEDICINE%20REMINDER%20SYSTEM-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Intelligent Medicine Reminder System"/></a></div>---
 
 🐍 My Contribution Journey
 
 <div align="center">Every contribution represents another step forward 🚀
 
-<br><img src="https://raw.githubusercontent.com/shashankrathnagiri/shashankrathnagiri/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Shashank Rathnagiri GitHub Contribution Snake"/></div>---
+<img src="https://github-readme-stats.vercel.app/api?username=shashankrathnagiri&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight&custom_title=My%20GitHub%20Journey" width="70%" alt="GitHub Journey"/></div>---
 
-📊 GitHub Profile Overview
+🌟 Current Focus
 
-<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shashankrathnagiri&theme=tokyonight" width="95%" alt="GitHub Profile Details"/><br><br>
+<div align="center">💻 Building Web Applications
+🤖 Exploring Artificial Intelligence
+🌱 Working With Machine Learning
+🐍 Improving Python Skills
+🚀 Creating Practical Projects
+📚 Learning New Technologies
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shashankrathnagiri&theme=tokyonight" width="45%" alt="Repositories Per Language"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shashankrathnagiri&theme=tokyonight" width="45%" alt="Most Commit Language"/></div>---
+</div>---
 
-🌐 Connect With Me
+📫 Connect With Me
 
-<div align="center"><a href="https://linkedin.com/in/shashank">
-<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a><a href="https://kaggle.com/shashankrathnairi">
-<img src="https://img.shields.io/badge/Kaggle-FOLLOW-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-</a><a href="https://instagram.com/itz._shas_">
-<img src="https://img.shields.io/badge/Instagram-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a><a href="https://github.com/shashankrathnagiri">
-<img src="https://img.shields.io/badge/GitHub-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<div align="center"><a href="https://github.com/shashankrathnagiri">
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a><a href="https://github.com/shashankrathnagiri?tab=repositories">
+<img src="https://img.shields.io/badge/My%20Projects-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
 </a></div>---
 
 <div align="center">⭐ Thanks for visiting my profile!
 
-Let's build something amazing. 🚀
-
-<br><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0072FF,100:00C6FF&height=120&section=footer" width="100%" alt="Footer"/></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E75B6,100:00C6FF&height=100&section=footer" width="100%" alt="Footer"/></div>
