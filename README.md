@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:0E75B6,100:00C6FF&height=190&section=header&text=SHASHANK%20RATHNAGIRI&fontSize=46&fontColor=FFFFFF&fontAlignY=48&animation=fadeIn" width="100%" alt="Shashank Rathnagiri"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:0E75B6,100:00C6FF&height=200&section=header&text=SHASHANK%20RATHNAGIRI&fontSize=46&fontColor=FFFFFF&fontAlignY=48&animation=fadeIn" width="100%" alt="Shashank Rathnagiri"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=750&lines=BCA+Student+%7C+Frontend+Developer;Python+%7C+Java+%7C+SQL+Enthusiast;AI+%26+Machine+Learning+Explorer;Learning+%E2%80%A2+Building+%E2%80%A2+Improving;Turning+Ideas+Into+Practical+Projects+%F0%9F%9A%80" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=800&lines=BCA+Student+%7C+Frontend+Developer;Python+%7C+Java+%7C+SQL+Enthusiast;AI+%26+Machine+Learning+Explorer;Building+Practical+Projects+%F0%9F%9A%80;Learn+%E2%80%A2+Build+%E2%80%A2+Improve" alt="Typing Animation"/>
 
 <br><br>
 
@@ -12,12 +12,16 @@
 <img src="https://komarev.com/ghpvc/?username=shashankrathnagiri&label=PROFILE%20VIEWS&color=00C6FF&style=for-the-badge" alt="Profile Views"/>
 </a>
 
-<a href="https://github.com/shashankrathnagiri?tab=followers">
-<img src="https://img.shields.io/github/followers/shashankrathnagiri?label=FOLLOWERS&style=for-the-badge&color=0E75B6" alt="Followers"/>
+<a href="https://github.com/shashankrathnagiri?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECTS-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
 </a>
 
-<a href="https://github.com/shashankrathnagiri?tab=repositories">
-<img src="https://img.shields.io/badge/MY%20PROJECTS-0072FF?style=for-the-badge&logo=github&logoColor=white" alt="My Projects"/>
+<a href="https://www.linkedin.com/in/shashank-rathnagiri-0a594a367/">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.instagram.com/itz._shas_/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 </div>
@@ -28,90 +32,73 @@
 
 <div align="center">
 
-### 💻 BCA Student | Frontend Developer | Python & AI Enthusiast
+### 💻 BCA Student • Frontend Developer • Python & AI Enthusiast
 
 </div>
 
-I am a **Bachelor of Computer Applications (BCA) student** with a strong interest in software development, web technologies, artificial intelligence, and machine learning.
+I am a **Bachelor of Computer Applications (BCA) student** passionate about technology, software development, web development, and artificial intelligence.
 
-I enjoy **learning new technologies, building practical projects, solving programming problems, and continuously improving my technical skills**.
+I enjoy transforming ideas into practical applications while continuously improving my programming and problem-solving skills.
 
-My goal is to develop useful applications that combine technology with real-world solutions. 🚀
+I'm currently focused on building projects that help me gain **real-world development experience** and prepare for a career in the technology industry.
 
 ---
 
 ## 🎓 Education
 
-### 🎓 Bachelor of Computer Applications (BCA)
+### Bachelor of Computer Applications — BCA
 
 **Currently Pursuing**
 
-* 📚 Course: Bachelor of Computer Applications
-* 💻 Focus Areas: Software Development, Web Development, Databases & AI
-* 🌱 Currently improving my skills in Python, Java, SQL and Web Development
-* 🚀 Building academic and personal projects to gain practical experience
+🎓 **Degree:** Bachelor of Computer Applications (BCA)
+💻 **Focus:** Software Development • Web Development • Databases • AI/ML
+🌱 **Learning:** Python • Java • SQL • JavaScript • Django
+🚀 **Approach:** Learn concepts → Build projects → Solve problems → Improve
 
 ---
 
-## 💡 About Me
+## 👨‍💻 About Me
 
 * 🎓 Currently pursuing **BCA**
 * 💻 Interested in **Frontend & Web Development**
-* 🐍 Learning and developing projects with **Python**
-* ☕ Practicing **Java Programming**
-* 🗄️ Working with **SQL & Databases**
+* 🐍 Developing projects using **Python**
+* ☕ Learning and practicing **Java**
+* 🗄️ Working with **SQL & Database Management**
 * 🤖 Exploring **Artificial Intelligence & Machine Learning**
 * 📊 Interested in **Data Analytics**
-* 🚀 Building practical applications
-* 📚 Always learning new technologies
+* 🚀 Building practical and academic projects
+* 🧠 Improving problem-solving and programming skills
+* 🌱 Continuously exploring new technologies
 
 ---
 
-## ⚡ My Development Philosophy
+# 🧠 Technical Skills
+
+### 💻 Programming
 
 <div align="center">
 
-### Learn → Build → Improve → Repeat 🚀
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp" alt="Programming Languages"/>
 
 </div>
 
-I believe that the best way to learn technology is by **building real projects, experimenting with new ideas, solving problems, and continuously improving**.
-
----
-
-# 🛠️ Skills & Technologies
-
-## 💻 Programming Languages
+### 🌐 Web Development
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,php" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,django,flask,nodejs" alt="Web Development"/>
 
 </div>
 
----
-
-## 🌐 Web Development
+### 🗄️ Databases
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,django,flask,nodejs,angular" alt="Web Development"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,postgres" alt="Databases"/>
 
 </div>
 
----
-
-## 🗄️ Databases
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,oracle" alt="Databases"/>
-
-</div>
-
----
-
-## 🤖 AI & Machine Learning
+### 🤖 AI & Machine Learning
 
 <div align="center">
 
@@ -119,13 +106,11 @@ I believe that the best way to learn technology is by **building real projects, 
 
 </div>
 
----
-
-## 🔧 Tools & Platforms
+### 🔧 Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,vscode" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" alt="Development Tools"/>
 
 </div>
 
@@ -133,32 +118,68 @@ I believe that the best way to learn technology is by **building real projects, 
 
 # 🚀 Featured Projects
 
-## 💬 College Enquiry Chatbot
+### 💬 College Enquiry Chatbot
 
-A chatbot designed to provide information related to college enquiries such as:
+An intelligent college enquiry chatbot designed to provide students and visitors with useful college-related information.
 
-* 🎓 Courses
-* 💰 Fee Details
-* 🏫 College Information
-* 📚 Academic Information
-* 🧑‍🎓 Student Enquiries
-* 🏠 Hostel Information
+**Key Features**
 
-**Technologies:** Python • ChatterBot • SQLite • NLP
+* 🎓 Course information
+* 💰 Fee details
+* 🏫 College information
+* 📚 Academic information
+* 🧑‍🎓 Student enquiries
+* 🏠 Hostel information
+* 🤖 Automated chatbot responses
 
----
-
-## 💊 Intelligent Medicine Reminder System
-
-A project designed to help users manage medicine schedules and reminders.
-
-**Technologies:** Python • Database • Application Development
+**Tech Stack:** `Python` `ChatterBot` `SQLite` `NLP`
 
 ---
 
-## 🐍 Python Projects
+### 💊 Intelligent Medicine Reminder System
 
-I am also working on small Python projects to improve my programming, problem-solving and application-development skills.
+A practical application concept designed to help users organize medicine schedules and reminders.
+
+**Tech Stack:** `Python` `Database` `Application Development`
+
+---
+
+### 🌐 Web Development Projects
+
+Building small and practical web projects to strengthen my understanding of:
+
+`HTML` • `CSS` • `JavaScript` • `Python` • `Django`
+
+---
+
+# 🌱 Currently Learning
+
+<div align="center">
+
+| Technology        | Learning Focus                            |
+| :---------------- | :---------------------------------------- |
+| 🐍 **Python**     | Application Development & Problem Solving |
+| ☕ **Java**        | OOP & Programming Fundamentals            |
+| 🌐 **JavaScript** | Interactive Web Development               |
+| 🗄️ **SQL**       | Database Management                       |
+| 🌐 **Django**     | Backend Web Development                   |
+| 🤖 **AI / ML**    | Machine Learning Fundamentals             |
+
+</div>
+
+---
+
+# 🎯 Career Goals
+
+My current goal is to grow from a **BCA student into a skilled software developer** by combining academic knowledge with practical project experience.
+
+* 🎓 Complete my **BCA**
+* 💻 Become a strong software developer
+* 🌐 Build professional web applications
+* 🤖 Develop meaningful AI/ML projects
+* 🧠 Strengthen Data Structures & Problem Solving
+* 🚀 Contribute to open-source projects
+* 💼 Prepare for opportunities in the technology industry
 
 ---
 
@@ -184,16 +205,6 @@ I am also working on small Python projects to improve my programming, problem-so
 
 ---
 
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shashankrathnagiri&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity"/>
-
-</div>
-
----
-
 # 🏆 GitHub Achievements
 
 <div align="center">
@@ -204,45 +215,36 @@ I am also working on small Python projects to improve my programming, problem-so
 
 ---
 
-# 🌱 Currently Learning
+# 💡 My Development Philosophy
 
 <div align="center">
 
-| Area               | Focus                                     |
-| ------------------ | ----------------------------------------- |
-| 💻 Web Development | HTML • CSS • JavaScript • Django          |
-| 🐍 Python          | Application Development & Problem Solving |
-| ☕ Java             | Programming & OOP                         |
-| 🗄️ Databases      | SQL & DBMS                                |
-| 🤖 AI/ML           | Machine Learning Fundamentals             |
-| 📊 Data            | Data Analysis & Visualization             |
+## **Learn → Build → Solve → Improve → Repeat 🚀**
+
+*"Every project is an opportunity to learn something new."*
 
 </div>
 
 ---
 
-# 🎯 My Goals
-
-* 🎓 Successfully complete my **BCA**
-* 💻 Become a skilled software developer
-* 🌐 Build professional web applications
-* 🤖 Develop practical AI/ML projects
-* 🧠 Improve problem-solving skills
-* 🚀 Contribute to open-source projects
-* 💼 Prepare for a career in the technology industry
-
----
-
-# 📫 Connect With Me
+# 📫 Let's Connect
 
 <div align="center">
+
+### I'm always open to connecting with developers, students, recruiters, and technology enthusiasts.
+
+<br>
 
 <a href="https://github.com/shashankrathnagiri">
-<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://github.com/shashankrathnagiri?tab=repositories">
-<img src="https://img.shields.io/badge/My%20Projects-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
+<a href="https://www.linkedin.com/in/shashank-rathnagiri-0a594a367/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.instagram.com/itz._shas_/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 </div>
@@ -251,10 +253,12 @@ I am also working on small Python projects to improve my programming, problem-so
 
 <div align="center">
 
-### ⭐ Thanks for visiting my GitHub profile!
+### ⭐ Thanks for visiting my profile!
 
-**Learning today. Building tomorrow. 🚀**
+**Building skills today. Creating solutions tomorrow. 🚀**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E75B6,100:00C6FF&height=100&section=footer" width="100%" alt="Footer"/>
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E75B6,100:00C6FF&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
